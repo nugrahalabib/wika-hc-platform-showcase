@@ -349,3 +349,10 @@ The recovery point is 6 hours for the database and 24 hours for uploaded files; 
 ---
 
 <sub>Built by [Nugraha Labib Mujaddid](https://github.com/nugrahalabib). This page describes a private codebase; questions about the product or a demo are welcome at [nugrahalabib@gmail.com](mailto:nugrahalabib@gmail.com).</sub>
+
+## Related
+
+- [Q-NEXUS for WIKA EPCC](https://github.com/nugrahalabib/wika-q-nexus-showcase)
+- [DashPro for WIKA EPCC](https://github.com/nugrahalabib/wika-pms-showcase)
+- [Spead AI Pro for WIKA EPCC](https://github.com/nugrahalabib/spead-pro-wika-showcase)
+- [All my work on GitHub](https://github.com/nugrahalabib)
